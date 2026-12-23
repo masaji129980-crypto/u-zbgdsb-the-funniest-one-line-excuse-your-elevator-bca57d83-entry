@@ -8,12 +8,13 @@ Entry for the make.fun bounty [The Funniest One-Line Excuse Your Elevator Gave f
 
 ## The line
 
-> I stopped between 4 and 5 because the man in 4B jabs my button with his elbow every morning, so today I am making him wait with me.
+> I stopped between 3 and 4 because the man in 6A slaps my door-close button like it owes him money, so today I am holding the doors open to watch him wait.
 
-One line, 131 characters, in the elevator's own first-person voice. The excuse
-is built on one concrete, petty detail — the man in 4B who jabs the button
-with his elbow every morning — and the punchline lands late: today the
-elevator returns the favour and makes him wait with it.
+One line, 154 characters, in the elevator's own first-person voice. The excuse
+is built on one concrete, petty detail — the man in 6A who slaps the
+door-close button like it owes him money — and the punchline lands at the
+very end: today the elevator gets its revenge by holding the doors open
+and watching him wait.
 
 ## How it runs
 
